@@ -7,12 +7,12 @@ This documentation covers all major components of the system:
 
 ## 📄 Table of Contents
 
-- [01 — Task Data Structure](./01_task_data_structure_.md)
-- [02 — Frontend Application (React)](./02_frontend_main_application_.md)
-- [03 — Backend API Endpoints](./03_backend_api_endpoints_.md)
-- [04 — Task Scoring Algorithm](./04_task_scoring_algorithm_.md)
-- [05 — Dependency Graph & Cycle Detection](./05_dependency_graph___cycle_detection_.md)
-- [06 — Data Validation & Serialization](./06_data_validation___serialization_.md)
+- [01 — Task Data Structure](/docs/01_task_data_structure_.md)
+- [02 — Frontend Application (React)](/docs/02_frontend_main_application_.md)
+- [03 — Backend API Endpoints](/docs/03_backend_api_endpoints_.md)
+- [04 — Task Scoring Algorithm](/docs/04_task_scoring_algorithm_.md)
+- [05 — Dependency Graph & Cycle Detection](/docs/05_dependency_graph___cycle_detection_.md)
+- [06 — Data Validation & Serialization](/docs/06_data_validation___serialization_.md)
 
 
 ---
