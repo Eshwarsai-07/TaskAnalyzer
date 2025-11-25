@@ -3,33 +3,32 @@
 Welcome to the **Task Analyzer** documentation.  
 This system intelligently scores, sorts, and prioritizes tasks based on urgency, importance, effort, and dependencies. It also detects circular dependencies and provides recommendations for what the user should work on today.
 
-This documentation covers all major components of the system:
+This documentation covers all major components of the system and provides a clear reference for contributors and maintainers.
+
+---
 
 ## Visual Overview
 
 ```mermaid
 flowchart TD
-    A0["Task Scoring Algorithm
-"]
-    A1["Backend API Endpoints
-"]
-    A2["Task Data Structure
-"]
-    A3["Frontend Main Application
-"]
-    A4["Data Validation & Serialization
-"]
-    A5["Dependency Graph & Cycle Detection
-"]
+    A0["Task Scoring Algorithm"]
+    A1["Backend API Endpoints"]
+    A2["Task Data Structure"]
+    A3["Frontend Main Application"]
+    A4["Data Validation & Serialization"]
+    A5["Dependency Graph & Cycle Detection"]
+
     A3 -- "Sends requests to" --> A1
-    A1 -- "Utilizes for validation" --> A4
-    A4 -- "Defines & validates format for" --> A2
-    A1 -- "Invokes for processing" --> A0
-    A0 -- "Uses for dependency analysis" --> A5
-    A5 -- "Analyzes relationships in" --> A2
-    A0 -- "Processes tasks in" --> A2
-    A3 -- "Generates & displays tasks of" --> A2
+    A1 -- "Uses serializers for" --> A4
+    A4 -- "Defines & validates" --> A2
+    A1 -- "Invokes scoring via" --> A0
+    A0 -- "Analyzes dependencies through" --> A5
+    A5 -- "Resolves relationships in" --> A2
+    A0 -- "Computes scores for" --> A2
+    A3 -- "Creates & displays tasks from" --> A2
 ```
+
+---
 
 ## 📄 Table of Contents
 
@@ -40,12 +39,11 @@ flowchart TD
 - [05 — Dependency Graph & Cycle Detection](/docs/05_dependency_graph___cycle_detection_.md)
 - [06 — Data Validation & Serialization](/docs/06_data_validation___serialization_.md)
 
-
 ---
 
 ## 📦 Overview
 
-The system provides:
+The **Task Analyzer** system provides:
 
 - A **Django REST API** for task analysis  
 - A **React frontend** that allows adding tasks and analyzing them  
