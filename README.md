@@ -5,6 +5,32 @@ This system intelligently scores, sorts, and prioritizes tasks based on urgency,
 
 This documentation covers all major components of the system:
 
+## Visual Overview
+
+```mermaid
+flowchart TD
+    A0["Task Scoring Algorithm
+"]
+    A1["Backend API Endpoints
+"]
+    A2["Task Data Structure
+"]
+    A3["Frontend Main Application
+"]
+    A4["Data Validation & Serialization
+"]
+    A5["Dependency Graph & Cycle Detection
+"]
+    A3 -- "Sends requests to" --> A1
+    A1 -- "Utilizes for validation" --> A4
+    A4 -- "Defines & validates format for" --> A2
+    A1 -- "Invokes for processing" --> A0
+    A0 -- "Uses for dependency analysis" --> A5
+    A5 -- "Analyzes relationships in" --> A2
+    A0 -- "Processes tasks in" --> A2
+    A3 -- "Generates & displays tasks of" --> A2
+```
+
 ## 📄 Table of Contents
 
 - [01 — Task Data Structure](/docs/01_task_data_structure_.md)
